@@ -1,0 +1,8 @@
+node_modules/
+.output/
+.wxt/
+.env
+.env.local
+dist/
+*.zip
+.debug-snapshots/

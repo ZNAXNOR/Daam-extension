@@ -1,0 +1,19 @@
+Daam Browser Extension (@daam/extension)
+Copyright (c) 2026 Daam (OD LABS). All Rights Reserved.
+
+This product includes software developed by Daam (OD LABS), licensed under the
+Business Source License 1.1 (see LICENSE).
+
+Third-Party Dependencies Notice
+-------------------------------
+This package incorporates or bundles third-party open-source software under
+permissive licenses, including:
+
+- jszip (https://stuk.github.io/jszip/) — Dual-licensed under MIT or GPL-3.0-or-later;
+  selected and redistributed under the MIT License.
+- node-forge (https://github.com/digitalbazaar/node-forge) — Dual-licensed under
+  BSD-3-Clause or GPL-2.0; selected and redistributed under the BSD-3-Clause License.
+- Other direct and transitive dependencies under MIT, Apache-2.0, BSD-2-Clause,
+  BSD-3-Clause, ISC, MPL-2.0, 0BSD, and CC0-1.0 licenses.
+
+All third-party copyrights remain the property of their respective owners.

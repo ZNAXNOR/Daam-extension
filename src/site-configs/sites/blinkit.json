@@ -1,0 +1,17 @@
+{
+  "siteKey": "blinkit",
+  "version": 2,
+  "defaultPlatform": "blinkit",
+  "defaultVertical": "quick_commerce",
+  "domains": ["blinkit.com", "www.blinkit.com"],
+  "privacyExcludePatterns": ["/cart", "/checkout", "/account", "/orders", "/address", "/wallet", "/login", "/payment"],
+  "subStoreRules": [],
+  "pdpChipAnchors": ["[data-daam-pdp-price=\"1\"]", "div.tw-text-300.tw-font-extrabold", "h1", "main"],
+  "listingCardSelectors": ["[role=\"button\"][data-pf=\"reset\"][id]", "a[href*=\"/prn/\"][href*=\"/prid/\"]"],
+  "priceSelectors": ["[data-daam-price=\"1\"]", "a[href*=\"/prn/\"]"],
+  "useJsonLd": true,
+  "mainWorldTap": {
+    "hydrationGlobals": ["__NEXT_DATA__"],
+    "urlAllowPatterns": ["/v1/layout/", "/v2/listing/", "/v1/prn/", "/v6/product/"]
+  }
+}

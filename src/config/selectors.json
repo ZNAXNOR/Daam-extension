@@ -1,0 +1,169 @@
+{
+	"version": "2026.12.2",
+	"schemaVersion": 1,
+	"amazon_in": {
+		"asin": ["input#ASIN", "input[name='ASIN']", "[data-asin]"],
+		"title": ["#productTitle", "#title"],
+		"dealPrice": [
+			"#corePriceDisplay_desktop_feature_div #apex-pricetopay-accessibility-label",
+			"#corePriceDisplay_desktop_feature_div .priceToPay .a-price-whole",
+			"#corePriceDisplay_desktop_feature_div .a-price .a-offscreen",
+			"#corePrice_feature_div .a-price .a-offscreen",
+			"#apex_offerDisplay_desktop .a-price .a-offscreen",
+			"#price_inside_buybox",
+			"#newBuyBoxPrice",
+			"#twister-plus-price-data-price",
+			"input[name='items[0.base][customerVisiblePrice][amount]']",
+			"#apex_desktop .a-price .a-offscreen",
+			"#priceblock_dealprice",
+			"#priceblock_ourprice"
+		],
+		"buyBoxPrice": [
+			"#corePriceDisplay_desktop_feature_div #apex-pricetopay-accessibility-label",
+			"#corePriceDisplay_desktop_feature_div .priceToPay .a-price-whole",
+			"#corePriceDisplay_desktop_feature_div .a-price .a-offscreen",
+			"#corePrice_feature_div .a-price .a-offscreen",
+			"#apex_offerDisplay_desktop .a-price .a-offscreen",
+			"#price_inside_buybox",
+			"#newBuyBoxPrice",
+			"#twister-plus-price-data-price",
+			"#apex_desktop .a-price .a-offscreen",
+			"input[name='items[0.base][customerVisiblePrice][amount]']"
+		],
+		"shippingCost": ["#mir-layout-DELIVERY_BLOCK", "#deliveryBlockMessage"],
+		"mrp": [
+			"#corePriceDisplay_desktop_feature_div [data-a-strike=\"true\"] .a-offscreen",
+			"#corePrice_feature_div .a-text-price .a-offscreen",
+			".basisPrice .a-offscreen",
+			".a-price.a-text-price .a-offscreen",
+			"#listPrice"
+		],
+		"couponDiscount": [
+			"#couponBadgeRegularVpc",
+			"[id^=\"couponText\"]",
+			"label[id^=\"couponText\"]",
+			".promoPriceBlockMessage",
+			".couponBadge"
+		],
+		"dealBadge": ["#dealBadge_feature_div", "#dealBadge_feature_div .a-badge-text"],
+		"merchantId": ["input#merchantID", "input[name='merchantID']", "[data-merchant-id]"],
+		"sellerName": ["#sellerProfileTriggerId", "#bylineInfo"],
+		"sellerContext": [
+			"#merchant-info",
+			"#shipsFromSoldBy_feature_div",
+			"#fulfillerInfoFeature_feature_div"
+		],
+		"fulfillment": [
+			"#shipsFromSoldBy_feature_div",
+			"#fulfillerInfoFeature_feature_div",
+			"#merchant-info"
+		],
+		"availability": ["#availability", "#outOfStock"],
+		"salesRank": [
+			"#productDetails_detailBullets_sections1",
+			"#detailBulletsWrapper_feature_div"
+		],
+		"rating": ["#acrPopover", "#acrPopover .a-icon-alt", "span[data-hook=\"rating-out-of-5\"]"],
+		"reviewCount": ["#acrCustomerReviewText", "[data-hook=\"total-review-count\"]"],
+		"offerCount": ["#olpLinkWidget_feature_div", "#aod-offer-count"],
+		"lowestNewPrice": ["#olpLinkWidget_feature_div .a-color-price", "#aod-offer-price"],
+		"brand": ["#bylineInfo"],
+		"categoryPath": ["#wayfinding-breadcrumbs_feature_div"],
+		"imageUrl": ["#landingImage", "#imgTagWrapperId img", "#imgBlkFront", "#main-image"],
+		"search": {
+			"card": [
+				"div[data-component-type=\"s-search-result\"][data-asin]",
+				".acsProductBlockV2[data-asin]",
+				"div.zg-grid-general-faceout",
+				"div.p13n-sc-uncoverable-faceout",
+				"div[data-testid=\"grid-deals-container\"] [data-asin]",
+				".feed-carousel-card",
+				".a-cardui [data-asin]",
+				"[data-testid=\"product-card\"]",
+				"[data-testid=\"deal-card\"]",
+				"#gridItemRoot",
+				".octopus-pc-item",
+				".s-card-container"
+			],
+			"title": [
+				"h2 span",
+				"h2 a span",
+				".p13n-sc-truncate",
+				"[class*=\"p13n-sc-css-line-clamp\"]",
+				"[data-cy=\"title-recipe\"] h2 span",
+				"[data-testid=\"product-card-title\"]",
+				".octopus-pc-asin-title",
+				"img[alt]",
+				"a[href*='/dp/']",
+				"a[href*='/gp/product/']"
+			],
+			"price": [
+				".a-price[data-a-color='base'] .a-offscreen",
+				".a-price .a-offscreen",
+				".a-price-whole",
+				".p13n-sc-price",
+				"[class*=\"p13n-sc-price\"]",
+				"[data-cy=\"price-recipe\"] .a-price .a-offscreen",
+				".octopus-pc-asin-price",
+				"span.a-color-price"
+			],
+			"mrp": [
+				".a-price[data-a-color='secondary'] .a-offscreen",
+				".a-price.a-text-price .a-offscreen"
+			],
+			"image": [
+				"img.s-image",
+				"img[data-testid=\"product-card-image\"]",
+				".p13n-product-image",
+				"img.a-dynamic-image",
+				"img[src*=\"media-amazon.com\"]"
+			],
+			"rating": ["[aria-label*='out of 5 stars']", "[data-cy=\"reviews-block\"] .a-icon-alt"],
+			"reviews": ["[aria-label*='ratings']", "[data-cy=\"reviews-block\"] a[aria-label*=\"ratings\"]"],
+			"sponsored": [
+				".puis-sponsored-label-text",
+				"a[href*=\"/sspa/click\"]",
+				"a[href*=\"aax-eu\"]",
+				"[data-component-type=\"sp-sponsored-result\"]"
+			]
+		},
+		"carousel": {
+			"containers": [
+				"#sp_detail",
+				"#sp_detail2",
+				"#similarities_feature_div",
+				"#HLCXComparisonTable",
+				".a-carousel-container",
+				"#sims-fbt",
+				"#rhf",
+				".feed-carousel",
+				"[data-testid=\"carousel\"]",
+				".a-carousel-viewport",
+				"[id^=\"anonCarousel\"]"
+			],
+			"title": [
+				"h2 span",
+				"h2 a span",
+				".p13n-sc-truncate",
+				"[class*=\"p13n-sc-css-line-clamp\"]",
+				"img[alt]",
+				"a[href*='/dp/']",
+				"a[href*='/gp/product/']",
+				"[title]"
+			],
+			"card": [
+				".a-carousel-card",
+				"td.comparison_baseitem_column",
+				"td.comparison_other_attribute_data",
+				"#sims-fbt [data-asin]"
+			],
+			"price": [
+				".a-price[data-a-color='base'] .a-offscreen",
+				".a-price .a-offscreen",
+				".a-price-whole",
+				".p13n-sc-price",
+				"span.a-color-price"
+			]
+		}
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"version": "2026.12.1",
+	"schemaVersion": 1,
+	"globalProtocols": ["chrome:", "edge:", "about:", "moz-extension:", "chrome-extension:"],
+	"domains": {
+		"amazon.in": {
+			"exactPaths": ["/gp/cart/view.html", "/cart"],
+			"pathPrefixes": [
+				"/gp/cart",
+				"/cart",
+				"/checkout",
+				"/gp/buy",
+				"/ap/",
+				"/your-orders",
+				"/gp/css",
+				"/gp/your-account",
+				"/hz/wishlist",
+				"/gp/help",
+				"/gp/sva",
+				"/flights",
+				"/gp/primecentral",
+				"/gp/video",
+				"/minitv",
+				"/music",
+				"/gp/message",
+				"/sspa/"
+			]
+		}
+	}
+}

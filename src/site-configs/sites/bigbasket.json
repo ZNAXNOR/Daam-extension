@@ -1,0 +1,24 @@
+{
+  "siteKey": "bigbasket",
+  "version": 3,
+  "defaultPlatform": "bigbasket",
+  "defaultVertical": "quick_commerce",
+  "domains": ["www.bigbasket.com", "bigbasket.com"],
+  "privacyExcludePatterns": ["/basket", "/checkout", "/member", "/orders", "/address", "/wallet", "/login", "/payment"],
+  "subStoreRules": [
+    {
+      "tag": "bbnow",
+      "pathPattern": "/(bbnow|now)(/|$)",
+      "platformOverride": "bbnow",
+      "verticalOverride": "quick_commerce"
+    }
+  ],
+  "pdpChipAnchors": ["[data-daam-pdp-price=\"1\"]", "h1"],
+  "listingCardSelectors": ["a[href*=\"/pd/\"]"],
+  "priceSelectors": ["[data-daam-price=\"1\"]", "a[href*=\"/pd/\"]"],
+  "useJsonLd": true,
+  "mainWorldTap": {
+    "hydrationGlobals": ["__NEXT_DATA__"],
+    "urlAllowPatterns": ["/listing-svc/v2/products", "/pd-svc/", "/ui-svc/v1/page/"]
+  }
+}
